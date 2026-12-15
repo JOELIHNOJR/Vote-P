@@ -145,7 +145,7 @@ Ejemplo de respuesta `409 Conflict` cuando un votante intenta votar por segunda 
 
 ```json
 {
-  "timestamp": "2026-12-15T04:10:12.345678Z",
+  "timestamp": "2026-12-15T04:50:15.879184200Z",
   "status": 409,
   "error": "Conflict",
   "message": "Voter with id 1 has already voted",
